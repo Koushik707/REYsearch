@@ -1,0 +1,56 @@
+# Core LLM + Langchain Eco system
+langchain
+langchain-core
+langchain-community
+langchain-openai
+
+# OpenAI
+openai
+
+# Tavily search tool
+tavily-python
+
+# Web scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment Variables
+python-dotenv
+
+# Asycn support(importtant for agents/tools)
+aiohttp
+
+# Data handling
+pandas
+
+# Token counting
+tiktoken
+
+# Logging/Debugging
+rich
+
+# Retry / Robustness
+tenacity
+
+# JSON handling
+orjson
+
+# Typing Support
+pydantic
+
+# For advanced parsing / html cleanup
+html5lib
+
+#UI
+pillow
+streamlit
+reportlab
+
+#PDF loader
+pymupdf
+pypdf
+
+# Vector store
+langchain-chroma
+chromadb
